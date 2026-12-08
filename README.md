@@ -28,7 +28,7 @@ docker compose -f docker-compose.ghcr.yml logs -f
 
 也可以直接运行容器：
 ```bash
-docker run -d --name text2img-service -p 51234:51234 ghcr.io/r1ddle1337/riddletext2img:latest
+docker run -d --name text2img-service -p 51234:51234 ghcr.io/wugan666/riddletext2img:latest
 ```
 如需固定版本，将 `latest` 替换为实际 tag（如 `v1.0.0`）。
 
@@ -47,7 +47,7 @@ docker run -d --name text2img-service -p 51234:51234 ghcr.io/r1ddle1337/riddlete
 ```bash
 mkdir -p /opt/text2img-service
 cd /opt/text2img-service
-curl -fsSL https://raw.githubusercontent.com/R1ddle1337/text2img-service/main/docker-compose.ghcr.yml -o docker-compose.ghcr.yml
+curl -fsSL https://raw.githubusercontent.com/wugan666/text2img-service/main/docker-compose.ghcr.yml -o docker-compose.ghcr.yml
 docker compose -f docker-compose.ghcr.yml up -d
 ```
 3. 验证服务
@@ -183,7 +183,7 @@ git push origin v1.0.0
 4. 第一次发布后，在 GitHub Packages 将镜像可见性设置为 `Public`
 
 镜像地址：
-`ghcr.io/r1ddle1337/riddletext2img`
+`ghcr.io/wugan666/riddletext2img`
 
 ## 模板说明
 

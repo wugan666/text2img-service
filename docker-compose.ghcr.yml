@@ -2,7 +2,7 @@ version: "3.8"
 
 services:
   text2img:
-    image: ghcr.io/r1ddle1337/riddletext2img:latest
+    image: ghcr.io/wugan666/riddletext2img:latest
     container_name: text2img-service
     ports:
       - "51234:51234"

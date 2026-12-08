@@ -11,7 +11,7 @@ permissions:
   packages: write
 
 env:
-  IMAGE_NAME: ghcr.io/r1ddle1337/riddletext2img
+  IMAGE_NAME: ghcr.io/wugan666/riddletext2img
 
 jobs:
   build-and-push:
